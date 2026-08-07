@@ -79,8 +79,6 @@ Some of the projects I plan to build include:
 - Hotel Reservation System
 - Banking System
 - Employee Management System
-- Inventory Management System
-- Airline Reservation System
 
 ---
 
